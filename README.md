@@ -138,8 +138,4 @@ jupyter notebook notebooks/House_Price_Prediction.ipynb
 
 **Manish** — SkillCraft Technology ML Internship, Task 1
 
----
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
